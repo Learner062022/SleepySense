@@ -3,7 +3,11 @@
 ## Overview
 Demonstrate and implement low-power strategies for ESP32 by using different sleep modes, optimizing peripheral behaviour and handling timed and event-based wakeups. 
 
+## Schematic
+![alt text](image.png)
+
 ## Installation
+
 1. ### Clone the repo
 ```bash
 git clone https://github.com/Learner062022/SleepySense.git
