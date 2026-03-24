@@ -24,6 +24,9 @@ pio run --target upload
 pio device monitor
 ```
 
+## Platform
+- PlatformIO
+
 ## Usage
 1. Power the microcontroller via USB or VIN.
 2. Observe LED status.
