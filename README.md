@@ -31,7 +31,7 @@ pio device monitor
 4. Optionally, open a serial monitor to see debug messages including wake cause.
 
 ## Features
-- LED indicator: **Green** when the door is open, **Red** when closed.
+- LED indicator: **Green** when the door is closed, **Red** when open.
 - Wakes from deep sleep on switch changes or timeout events.
 - Detects and reports the wake cause.
 - Demonstrates low-power strategies for ESP32, including deep sleep and peripheral optimization.
